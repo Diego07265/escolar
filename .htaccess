@@ -1,0 +1,12 @@
+# Turn rewrite engine on
+Options +FollowSymlinks
+RewriteEngine on
+
+
+# map neat URL to internal URL
+RewriteRule 	^index  index.php  [nc,qsa]
+
+#controladores
+RewriteRule 	^Manzana/Estudiante/(\w+)/?$ Controller/estudianteController.php?case=$1 [nc,qsa]
+
+Options All -Indexes
